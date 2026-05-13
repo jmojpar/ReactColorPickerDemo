@@ -9,7 +9,6 @@
 
 .App-header {
   background-color: #222;
-  height: 150px;
   padding: 20px;
   color: white;
 }
@@ -29,18 +28,30 @@
 
 
 .color-container {
-  margin: auto;
+  margin: 1rem auto;
   border: 2px solid;
-  width: 409px;
-  height: 150px;
+  width: 100%;
+  max-width: 409px;
+  aspect-ratio: 409 / 150;
 }
 
-button{
+.color-picker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+}
+
+button {
   padding: 50px;
 }
 
 .button-container {
   margin: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
 }
 
 .color-blue {
